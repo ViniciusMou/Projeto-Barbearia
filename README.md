@@ -24,3 +24,10 @@ Projeto realizado em equipe na faculdade, com divisão de tarefas entre estrutur
 Status
 
 Finalizado (projeto acadêmico)
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/b06e2080-669e-406c-bbaa-58f4ade68d60" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/aa2da1de-f978-4adf-9dbb-75f6eed5521e" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/94258697-e207-498c-89ac-a9bc5e9342d4" />
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/d6405f78-01dd-4924-945e-506040567ab8" />
+
+
+
